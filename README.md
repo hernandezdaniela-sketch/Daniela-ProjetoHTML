@@ -1,1 +1,2 @@
 # Daniela-ProjetoHTML
+Meu nome é Daniela Moreno, tenho 15 anos, sou estrangeira, específicamente da Venezuela. Sou uma estudante do colégio JOF. Gosto de ler, escrever, pintar, comer e dormir. No futuro gostaría de trabalhar como maquiadora, seja artística ou outra área da maquiagem, mas que seja profissionalmente. Treino vôlei, mas vejo como uma forma de não ser sedentária e gosto muito de praticá-lo, a pesar de não pensar nele como uma profissão ou coisa do tipo; se fosse para escolher algum esporte seria uma arte marcial, mas esse penamento pode mudar a qualquer momento.
